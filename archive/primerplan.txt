@@ -1,0 +1,6 @@
+1. La Arquitectura Básica 🏗️El Núcleo: El centro denso con Protones ($+$) y Neutrones (neutros). Los protones son el "ID" del átomo (Número Atómico $Z$).La Nube: No hay órbitas de planetas, sino orbitales (zonas de probabilidad).La Dualidad: El electrón se comporta como partícula y como onda. Por eso no "viaja", sino que "vibra" en estados estacionarios.
+
+Regla,Descripción,Efecto en tu Código
+Jerarquía (l<n),El subnivel (l) no puede ser mayor o igual al nivel (n).,Evita que existan orbitales imposibles como el 1p.
+Energía (n+l),Los electrones llenan primero donde la suma de n y l es menor.,Hace que el 4s se llene antes que el 3d (Regla de Madelung).
+Capacidad (2⋅(2l+1)),"Cada tipo de orbital tiene un límite de ""pasajeros"".","Define que s=2,p=6,d=10,f=14."

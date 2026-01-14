@@ -1,0 +1,1 @@
+1: crear atomos de sodio y de cloro, y crear moléculas de sal, ver que pasa si se le intentan añadir más atomos de cloro a la molécula ya hecha
